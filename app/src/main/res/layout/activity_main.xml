@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9E5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pokedex"
+            android:textSize="32sp"
+            android:textColor="#FF3B30"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Input para ID do Pokémon -->
+        <EditText
+            android:id="@+id/et_pokemon_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Pokémon ID"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <!-- Botão de pesquisa -->
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search Pokémon"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF3B30"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:textAllCaps="false"
+            android:elevation="4dp"/>
+
+        <!-- Nome do Pokémon destacado -->
+        <TextView
+            android:id="@+id/tv_pokemon_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="24sp"
+            android:textColor="#222222"
+            android:textStyle="bold"
+            android:paddingTop="24dp"
+            android:gravity="center"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- Texto para detalhes do Pokémon -->
+        <TextView
+            android:id="@+id/tv_pokemon_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pokémon Details will appear here"
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:paddingTop="8dp"
+            android:gravity="center" />
+
+        <!-- RecyclerView para sprites -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_sprites"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal" />
+
+    </LinearLayout>
+</ScrollView>
